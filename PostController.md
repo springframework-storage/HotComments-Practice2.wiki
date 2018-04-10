@@ -282,3 +282,17 @@
     "msg": "게시글 등록"
 }
 </code></pre>
+
+***
+
+## 게시글 삭제 (Comment & Likes 포함)
+<table>
+<tr>
+<td>메소드</td>
+<td>경로</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>{categoryId}/{no}</td>
+</tr>
+</table>
