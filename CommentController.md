@@ -38,3 +38,17 @@
     "msg": "댓글 등록 성공"
 }
 </code></pre>
+
+***
+
+## 댓글 삭제 (Likes 포함)
+<table>
+<tr>
+<td>메소드</td>
+<td>경로</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>board/{categoryId}/{postNo}/{commentId}</td>
+</tr>
+</table>
